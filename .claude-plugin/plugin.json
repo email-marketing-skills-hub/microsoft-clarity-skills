@@ -1,0 +1,27 @@
+{
+  "name": "microsoft-clarity-skills",
+  "displayName": "Microsoft Clarity Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "14 practical Microsoft Clarity Agent Skills for aggregate click and scroll heatmaps, session-review planning, segmentation, rage and dead clicks, mobile UX, accessibility, privacy, CRO, GA4 comparison, funnel diagnosis, experiments and reporting.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/microsoft-clarity-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Microsoft Clarity",
+    "behavior analytics",
+    "heatmaps",
+    "session analysis",
+    "UX analytics",
+    "CRO",
+    "rage clicks",
+    "dead clicks",
+    "GA4",
+    "privacy",
+    "agent skills"
+  ]
+}
