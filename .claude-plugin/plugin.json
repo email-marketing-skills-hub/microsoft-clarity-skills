@@ -1,7 +1,7 @@
 {
   "name": "microsoft-clarity-skills",
   "displayName": "Microsoft Clarity Skills - Automations.app",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "14 practical Microsoft Clarity Agent Skills for aggregate click and scroll heatmaps, session-review planning, segmentation, rage and dead clicks, mobile UX, accessibility, privacy, CRO, GA4 comparison, funnel diagnosis, experiments and reporting.",
   "author": {
     "name": "Automations.app",
@@ -14,6 +14,7 @@
   "keywords": [
     "Microsoft Clarity",
     "Clarity",
+    "MSFT",
     "behavior analytics",
     "heatmaps",
     "session analysis",
